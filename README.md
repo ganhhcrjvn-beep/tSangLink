@@ -4,7 +4,7 @@
 
 - 📦 **Phiên bản mới nhất**: `v0.8.0`
 - ⬇️ **Tải bản cài đặt / chạy trực tiếp (.exe)**: [tsanglink.exe (v0.8.0)](https://github.com/ganhhcrjvn-beep/tsanglink/releases/download/v0.8.0/tsanglink.exe)
-- 🔒 **SHA-256 (`tsanglink.exe`)**: `5AED59DD22CDA5FFCB790585C58555660F93EE4C6820CDA18AB856C57757550F`
+- 🔒 **SHA-256 (`tsanglink.exe`)**: `63EFC329E3F5DD91A2729F8302D7B92CE4C112B982C8916C188A31CBB191AE69`
 
 ---
 
