@@ -1,6 +1,6 @@
 {
   "version": "0.8.0",
-  "notes": "tsanglink v0.8.0: Tích hợp đầy đủ quản lý đa session (.session/.json/tdata), gắn Proxy 1-1 & GeoIP, đọc bước cuối & kháng @SpamBot tự động kèm trình duyệt CAPTCHA riêng Proxy, và bộ công cụ nhóm/seeding.",
-  "exe_url": "https://github.com/ganhhcrjvn-beep/tsanglink/releases/download/v0.8.0/tsanglink.exe",
-  "sha256": "63EFC329E3F5DD91A2729F8302D7B92CE4C112B982C8916C188A31CBB191AE69"
+  "notes": "tSangLink v0.8.0: Tích hợp đầy đủ quản lý đa session (.session/.json/tdata), gắn Proxy 1-1 & GeoIP, đọc bước cuối & kháng @SpamBot tự động kèm trình duyệt CAPTCHA riêng Proxy, và bộ công cụ nhóm/seeding.",
+  "exe_url": "https://github.com/ganhhcrjvn-beep/tSangLink/releases/download/v0.8.0/tSangLink.exe",
+  "sha256": "7FECCFC77B3893F8D1731B126088E295D3BE335119FC4CE7FE92C9FD1856A714"
 }
